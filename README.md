@@ -16,3 +16,4 @@
 # numpy - https://github.com/adas754/ML_Foundations/blob/main/numpy_final.ipynb
 # svm -> https://medium.com/@devsachin0879/support-vector-machine-a-comprehensive-guide-part2-82baa59f29a2
 # car price prediction - https://github.com/adas754/ML_Foundations/blob/main/Project_8_Car_Price_Prediction.ipynb
+# https://github.com/adas754/ML_Foundations/blob/main/Hc_k_m_pca.ipynb -> hc kmeans pca
